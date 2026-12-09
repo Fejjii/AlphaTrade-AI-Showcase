@@ -18,7 +18,7 @@
 <p align="center"><a href="https://alphatrade.sofienfejji.com/login"><b>👉 Try the live demo</b></a> &nbsp;·&nbsp; click <b>Try the demo</b> on the sign-in page. No account needed.</p>
 
 > [!NOTE]
-> This is the **public showcase** of AlphaTrade AI. The source code is private. **Code access is available on request** for interviews and technical reviews: reach out on LinkedIn.
+> This is the **public showcase** of AlphaTrade AI: what it does and how it is built. **Code access is available on request** for interviews and technical reviews: reach out on LinkedIn.
 
 ---
 

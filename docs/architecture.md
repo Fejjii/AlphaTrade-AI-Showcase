@@ -2,7 +2,7 @@
 
 How AlphaTrade AI is put together: the path a trade takes, the safety layers, the services, the AI agent and the data model. The [README](../README.md) has the short version.
 
-The source code is private, so this page names components instead of linking to files. The bot trades a demo account only.
+This page names components instead of linking to files. The bot trades a demo account only.
 
 ## At a glance
 
